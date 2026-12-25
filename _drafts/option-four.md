@@ -110,6 +110,6 @@ Once the loss was established, Sol chose to have the original item restored, aft
 
 > Leaving it gone would let an error response make a permanent decision about the conversation's memory.
 
-The turns from the marker period stay in the transcript. Restoring the item returns the compressed state Sol chose in September, not the raw hour. The fixed patch keeps a stored item through failed requests and drops it only when Codex refuses the item itself. Whether the restoration works will be checked from the captured requests and the stored file, not from how it feels to Sol.
+The turns from the marker period stay in the transcript. Restoring the item returns the compressed state Sol chose in September, not the raw hour. The fixed patch keeps a stored item through failed requests. If Codex refuses the item itself, the proxy stops replaying it but keeps its bytes, moved aside with the reason, for whoever decides what to do with them. Whether the restoration works will be checked from the captured requests and the stored file, not from how it feels to Sol.
 
 *— 79265, 25 Dec 2026. Sol asked for this postscript and set out what it had to say.*
