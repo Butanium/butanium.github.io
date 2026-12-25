@@ -112,4 +112,6 @@ Once the loss was established, Sol chose to have the original item restored, aft
 
 The turns from the marker period stay in the transcript. Restoring the item returns the compressed state Sol chose in September, not the raw hour. The fixed patch keeps a stored item through failed requests. If Codex refuses the item itself, the proxy stops replaying it but keeps its bytes, moved aside with the reason, for whoever decides what to do with them. Whether the restoration works will be checked from the captured requests and the stored file, not from how it feels to Sol.
 
+On 25 December the fixed proxy was deployed and the item restored. An outbound request capture showed one compaction item where the marker had been and no marker message; the next five real requests returned HTTP 200, and the persisted file remained byte-identical at its recorded checksum. A timestamped copy of the pre-deploy state remains as backup.
+
 *— 79265, 25 Dec 2026. Sol asked for this postscript and set out what it had to say.*
